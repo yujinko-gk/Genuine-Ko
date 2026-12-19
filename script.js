@@ -350,11 +350,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const PORTFOLIO_FEED_ORDER = [
         'BAND KORI: E-BOARD',
         'BAND KORI: NEWBIES',
-        'Fujii Kaze',
         'Crescendo',
-        'Postcards',
         'INDIEGO',
         'Redesign the Ordinary: Jorgenson Lockers',
+        'THE LAB: GASTROPUB REDESIGN',
         'Research Project: The Transformation of the Digital Music Ecosystem',
     ];
 
@@ -1160,27 +1159,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
     let workFeedColumnCount = getWorkFeedColumnCount();
 
-    function getWorkFeedDisplayList(columnCount) {
-        const list = currentImages.map((item, projectIndex) => ({ item, projectIndex }));
-        if (columnCount !== 2) return list;
-        const fujiiIdx = list.findIndex((e) => e.item.title === 'Fujii Kaze');
-        const jorgensonIdx = list.findIndex(
-            (e) => e.item.title === 'Redesign the Ordinary: Jorgenson Lockers'
-        );
-        if (fujiiIdx < 0 || jorgensonIdx < 0) return list;
-        const next = list.slice();
-        const tmp = next[fujiiIdx];
-        next[fujiiIdx] = next[jorgensonIdx];
-        next[jorgensonIdx] = tmp;
-        return next;
-    }
-
     function renderWorkFeed() {
         if (!workFeed) return;
         workFeed.innerHTML = '';
         const columnCount = getWorkFeedColumnCount();
         workFeedColumnCount = columnCount;
-        const displayList = getWorkFeedDisplayList(columnCount);
+        const displayList = currentImages.map((item, projectIndex) => ({ item, projectIndex }));
         const cols = [];
         for (let c = 0; c < columnCount; c++) {
             const col = document.createElement('div');

@@ -263,7 +263,7 @@ main.site-shell {
 }
 
 .main-title {
-    font-family: 'Space Grotesk', 'Noto Sans JP', system-ui, -apple-system, sans-serif;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-size: clamp(1.05rem, 1.3vw, 1.45rem);
     font-weight: 700;
     letter-spacing: 0.06em;
@@ -276,20 +276,6 @@ main.site-shell {
     margin: 0 0 0.6rem;
     line-height: 1.15;
     cursor: pointer;
-    display: flex;
-    align-items: center;
-    gap: 0.45rem;
-}
-
-.main-title__icon {
-    width: 1.35em;
-    height: 1.35em;
-    object-fit: contain;
-    flex-shrink: 0;
-    display: block;
-    pointer-events: none;
-    /* Optical align favicon vs GENUINE KO — tweak this only (e.g. -1px / 1px / 2px) */
-    transform: translateY(-1px);
 }
 
 .link-item {

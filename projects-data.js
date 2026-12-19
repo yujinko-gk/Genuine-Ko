@@ -42,31 +42,6 @@ window.PORTFOLIO_GALLERY = {
             workFeedThumbSlideIndices: [6, 7, 8, 9, 10, 11, 12],
         },
         {
-            src: "./images 2/Fujii Kaze poster only.webp",
-            width: 2000,
-            height: 2860,
-            title: "Fujii Kaze",
-            year: "2025",
-            detailHideYear: true,
-            longDesc: "A fan art poster exploring visual hierarchy and design elements",
-        },
-        {
-            src: "./images 2/1.webp",
-            width: 3000,
-            height: 1854,
-            title: "Postcards",
-            year: "2024",
-            longDesc:
-                "Postcards filled with moments that grow more meaningful when shared.",
-            slides: [
-                "./images 2/1.webp",
-                "./images 2/PC1.webp",
-                "./images 2/PC2.webp",
-                "./images 2/PC3.webp",
-                "./images 2/PC4.webp",
-            ],
-        },
-        {
             src: "./images 2/CS2.webp",
             width: 5121,
             height: 3166,
@@ -96,6 +71,24 @@ window.PORTFOLIO_GALLERY = {
             longDesc:
                 "Social media content design for a K-pop band at USC, with a Y2K theme.",
             slides: ["./images 2/LILLIAN.webp", "./images 2/GENUINE.webp", "./images 2/AMANDA.webp"],
+        },
+        {
+            src: "./images 2/Lab1.png",
+            width: 998,
+            height: 1331,
+            title: "THE LAB: GASTROPUB REDESIGN",
+            year: "2026",
+            longDesc:
+                "A brand redesign creating a more inviting after-work space for USC faculty",
+            detailArticleHtml:
+                "<p>A brand redesign creating a more inviting after-work space for USC faculty</p>",
+            slides: [
+                "./images 2/The lab/1.png",
+                "./images 2/The lab/2.png",
+                "./images 2/The lab/3.png",
+                "./images 2/The lab/4.png",
+                "./images 2/The lab/5.png",
+            ],
         },
         {
             src: "./images 2/KORI_eboardpost1.webp",
